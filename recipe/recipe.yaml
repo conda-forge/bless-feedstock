@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bless
-  version: "0.4.2"
+  version: "0.4.3"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/HaoZeke/bless/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a547c380e04d0b7cc3c3a069fbfaa05dfd608749be8fd0d131aec961bf16a017
+  sha256: 482fcc2a0b2525d338f197421516d49ae89d041a2ebd74f5e14dae8e0f2c8912
 
 build:
   number: 0
